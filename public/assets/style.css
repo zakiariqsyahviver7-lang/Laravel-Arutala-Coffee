@@ -1,0 +1,67 @@
+/* Pengaturan Layout Utama */
+body {
+    background-color: #F5F6FA; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar Kiri */
+.sidebar {
+    width: 260px;
+    background-color: #0A0A0A; /* Hitam pekat */
+    min-height: 100vh;
+    transition: all 0.3s;
+}
+
+.sidebar .nav-link {
+    color: #FFFFFF;
+    padding: 15px 20px;
+    margin-bottom: 5px;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+    background-color: #7B5C4A; /* Warna cokelat untuk menu aktif */
+    color: white;
+}
+
+.sidebar .nav-link i {
+    font-size: 1.2rem;
+}
+
+/* Navbar Atas */
+.topbar {
+    background-color: #5C3A21; /* Cokelat kopi Arutala */
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    color: white;
+}
+
+/* Kartu Ringkasan (Summary Cards) */
+.summary-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.summary-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+/* Tabel Kustom */
+.table-arutala th {
+    background-color: #E2E2E2;
+    color: #333;
+    font-weight: 600;
+}
